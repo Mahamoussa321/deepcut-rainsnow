@@ -205,3 +205,27 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# ------------------------------
+# Project-specific ignores (clean)
+# ------------------------------
+
+# Keep raw data and bulky intermediates local
+data/**
+outputs/**
+
+# Results: ignore by default but allow publishable figures
+results/**
+!results/
+!results/figures/
+!results/figures/*.png
+!results/README.md
+
+# Model weights / checkpoints
+*.h5
+*.ckpt
+
+# R-specific cruft
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
