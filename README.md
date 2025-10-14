@@ -19,18 +19,22 @@ To train the DeepCut model, run:
 python scripts/train_variants.py  
 
 ## Project Structure
-deepcut-rainsnow/  
-│── configs/          – Configuration files  
-│── data/             – Input datasets (ignored in git)  
-│── docs/             – Documentation  
-│── models/           – Saved model definitions  
-│── outputs/          – Model outputs (ignored in git)  
-│── results/          – Processed results / summaries  
-│── scripts/          – Training and evaluation scripts  
-│   └── train_variants.py  
-│── LICENSE           – License file  
-│── README.md         – Project documentation  
-│── requirements.txt  – Python dependencies  
+deepcut-rainsnow/
+│── configs/ – Configuration files
+│── data/ – Input datasets (ignored in git)
+│── docs/ – Documentation
+│── models/ – Saved model definitions
+│── outputs/ – Model outputs (ignored in git)
+│── results/ – Processed results / summaries
+│ └── figures/ – Publication PNGs (tracked)
+│── R/
+│ └── scripts/
+│ └── analysis_koppen_thresholds.R – Generates figures
+│── scripts/ – Training/evaluation (Python)
+│ └── train_variants.py
+│── LICENSE – License file
+│── README.md – Project documentation
+│── requirements.txt – Python dependencies 
 
 ## Requirements
 - Python 3.9+  
@@ -41,6 +45,7 @@ deepcut-rainsnow/
 - scikit-learn  
 
 (See `requirements.txt` for the full list of dependencies.)
+*Optional for figures*: R (4.x) with packages: `tidyverse`, `terra`, `sf`, `tidyterra`, `rnaturalearth`, `scico`, `viridis`, `ggtext`, `patchwork`, `units`.
 
 ## Citation
 If you use this code in your research, please cite:
