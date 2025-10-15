@@ -404,9 +404,6 @@ def export_full_cutpoints_and_preds(
     print(f"[{tag}] Wrote ALL-ROWS export → {csv_path}  (shape={out.shape})")
 
 
-
-  
-
 # ---------- Runner
 def run_variant(tag, cfg, outdir):
     print(f"\n========== VARIANT: {tag} ==========")
@@ -427,8 +424,6 @@ def run_variant(tag, cfg, outdir):
     df = df.dropna(subset=[y_var, region_col]).copy()
     train_df, test_df = split_df(df)
 
-
- 
 
 
     # region encoder
